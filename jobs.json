@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T13:39:26.088706+00:00",
+  "exportedAt": "2026-12-02T19:40:15.378135+00:00",
   "focus": "北京 · 交互/视觉/AIGC/产品设计 · 互联网大厂/AI公司/外企",
   "jobs": [
     {
@@ -67,6 +67,23 @@
       "priorityKind": "外企"
     },
     {
+      "id": "nc-pw-342348",
+      "company": "美团\n互联网综合\n10000人以上\n校招高薪榜",
+      "title": "产品经理（补录）",
+      "city": "北京",
+      "batch": "2027 秋招",
+      "url": "https://www.nowcoder.com/jobs/detail/342348?deliverSource=1&pageSource=5001&channel=npJobTab&logid=2d4adc3ec648de474eb4b4302db8a6a1",
+      "publishedAt": "2026-12-02T19:38:17.936872+00:00",
+      "deadline": "",
+      "source": "牛客网·校招职位",
+      "verification": "待核验",
+      "status": "待投递",
+      "notes": "",
+      "target": true,
+      "priorityKind": "互联网大厂",
+      "createdAt": "2026-12-02T19:38:18.210958+00:00"
+    },
+    {
       "id": "nc-pw-443976",
       "company": "美团\n互联网综合\n10000人以上\n校招高薪榜",
       "title": "AI产品经理（加急）",
@@ -82,23 +99,6 @@
       "target": true,
       "priorityKind": "互联网大厂",
       "createdAt": "2026-12-01T13:37:09.379580+00:00"
-    },
-    {
-      "id": "nc-pw-342348",
-      "company": "美团\n互联网综合\n10000人以上\n校招高薪榜",
-      "title": "产品经理（补录）",
-      "city": "北京",
-      "batch": "2027 秋招",
-      "url": "https://www.nowcoder.com/jobs/detail/342348?deliverSource=1&pageSource=5001&channel=npJobTab&logid=8486f63f81c6f2643264d27258511435",
-      "publishedAt": "2026-11-30T05:36:02.377860+00:00",
-      "deadline": "",
-      "source": "牛客网·校招职位",
-      "verification": "待核验",
-      "status": "待投递",
-      "notes": "",
-      "target": true,
-      "priorityKind": "互联网大厂",
-      "createdAt": "2026-11-30T05:36:02.688921+00:00"
     },
     {
       "id": "nc-pw-472021",
