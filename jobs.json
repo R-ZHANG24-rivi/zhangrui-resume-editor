@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-17T04:12:49.850402+00:00",
+  "exportedAt": "2026-12-18T03:33:34.319243+00:00",
   "focus": "北京 · 交互/视觉/AIGC/产品设计 · 互联网大厂/AI公司/外企",
   "jobs": [
     {
@@ -422,6 +422,40 @@
       "createdAt": "2026-08-11T11:23:36.478336+00:00"
     },
     {
+      "id": "nc-pw-477763",
+      "company": "墨泊可士\n互联网综合\n500-999人",
+      "title": "产品经理（校招）",
+      "city": "北京",
+      "batch": "2027 秋招",
+      "url": "https://www.nowcoder.com/jobs/detail/477763?deliverSource=1&pageSource=5001&channel=npJobTab&logid=a6da941a9e09b7247709c7ffb300ccdf",
+      "publishedAt": "2026-12-18T03:31:58.209816+00:00",
+      "deadline": "",
+      "source": "牛客网·校招职位",
+      "verification": "待核验",
+      "status": "待投递",
+      "notes": "",
+      "target": false,
+      "priorityKind": "",
+      "createdAt": "2026-12-18T03:31:58.591622+00:00"
+    },
+    {
+      "id": "nc-pw-470226",
+      "company": "北森",
+      "title": "2027届校招-软件产品经理（北京、成都）(J14870)",
+      "city": "北京",
+      "batch": "2027 秋招",
+      "url": "https://www.nowcoder.com/jobs/detail/470226?deliverSource=2&pageSource=5003",
+      "publishedAt": "2026-12-18T03:31:58.472103+00:00",
+      "deadline": "",
+      "source": "牛客网·校招职位",
+      "verification": "待核验",
+      "status": "待投递",
+      "notes": "",
+      "target": false,
+      "priorityKind": "",
+      "createdAt": "2026-12-18T03:31:58.591649+00:00"
+    },
+    {
       "id": "nc-pw-477249",
       "company": "南京元序智科科技有限公司\n未知\n暂无",
       "title": "Ai产品经理",
@@ -471,23 +505,6 @@
       "target": false,
       "priorityKind": "",
       "createdAt": "2026-12-13T11:06:57.875918+00:00"
-    },
-    {
-      "id": "nc-pw-470226",
-      "company": "北森",
-      "title": "2027届校招-软件产品经理（北京、成都）(J14870)",
-      "city": "北京",
-      "batch": "2027 秋招",
-      "url": "https://www.nowcoder.com/jobs/detail/470226?deliverSource=2&pageSource=5003",
-      "publishedAt": "2026-12-12T13:14:43.589289+00:00",
-      "deadline": "",
-      "source": "牛客网·校招职位",
-      "verification": "待核验",
-      "status": "待投递",
-      "notes": "",
-      "target": false,
-      "priorityKind": "",
-      "createdAt": "2026-12-12T13:14:43.638463+00:00"
     },
     {
       "id": "nc-pw-467318",
