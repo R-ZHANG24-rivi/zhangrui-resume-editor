@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-21T03:32:49.918787+00:00",
+  "exportedAt": "2026-12-22T05:07:00.339481+00:00",
   "focus": "北京 · 交互/视觉/AIGC/产品设计 · 互联网大厂/AI公司/外企",
   "jobs": [
     {
@@ -422,13 +422,13 @@
       "createdAt": "2026-08-11T11:23:36.478336+00:00"
     },
     {
-      "id": "nc-pw-477785",
-      "company": "墨泊可士\n互联网综合\n500-999人",
-      "title": "产品经理（校招）",
+      "id": "nc-pw-477249",
+      "company": "南京元序智科科技有限公司\n未知\n暂无",
+      "title": "Ai产品经理",
       "city": "北京",
       "batch": "2027 秋招",
-      "url": "https://www.nowcoder.com/jobs/detail/477785?deliverSource=1&pageSource=5001&channel=npJobTab&logid=671bddcd9ee63623c0955cd7132f37d5",
-      "publishedAt": "2026-12-21T03:30:58.176576+00:00",
+      "url": "https://www.nowcoder.com/jobs/detail/477249?deliverSource=1&pageSource=5001&channel=npJobTab&logid=e532598e5363f191ab46e5f0c1371454",
+      "publishedAt": "2026-12-22T05:04:58.765598+00:00",
       "deadline": "",
       "source": "牛客网·校招职位",
       "verification": "待核验",
@@ -436,7 +436,58 @@
       "notes": "",
       "target": false,
       "priorityKind": "",
-      "createdAt": "2026-12-21T03:30:58.465761+00:00"
+      "createdAt": "2026-12-22T05:04:59.140169+00:00"
+    },
+    {
+      "id": "nc-pw-477943",
+      "company": "南京控维通信科技股份有限公司\n研究所\n100-499人",
+      "title": "产品经理",
+      "city": "北京",
+      "batch": "2027 秋招",
+      "url": "https://www.nowcoder.com/jobs/detail/477943?deliverSource=1&pageSource=5001&channel=npJobTab&logid=e532598e5363f191ab46e5f0c1371454",
+      "publishedAt": "2026-12-22T05:04:58.831494+00:00",
+      "deadline": "",
+      "source": "牛客网·校招职位",
+      "verification": "待核验",
+      "status": "待投递",
+      "notes": "",
+      "target": false,
+      "priorityKind": "",
+      "createdAt": "2026-12-22T05:04:59.140190+00:00"
+    },
+    {
+      "id": "nc-pw-477785",
+      "company": "墨泊可士\n互联网综合\n500-999人",
+      "title": "产品经理（校招）",
+      "city": "北京",
+      "batch": "2027 秋招",
+      "url": "https://www.nowcoder.com/jobs/detail/477785?deliverSource=1&pageSource=5001&channel=npJobTab&logid=e532598e5363f191ab46e5f0c1371454",
+      "publishedAt": "2026-12-22T05:04:58.869911+00:00",
+      "deadline": "",
+      "source": "牛客网·校招职位",
+      "verification": "待核验",
+      "status": "待投递",
+      "notes": "",
+      "target": false,
+      "priorityKind": "",
+      "createdAt": "2026-12-22T05:04:59.140196+00:00"
+    },
+    {
+      "id": "nc-pw-477584",
+      "company": "北森\n企业服务\n1000-9999人\n高新技术",
+      "title": "测评产品经理（北京）（J14862）",
+      "city": "北京",
+      "batch": "2027 秋招",
+      "url": "https://www.nowcoder.com/jobs/detail/477584?deliverSource=1&pageSource=5001&channel=npJobTab&logid=e532598e5363f191ab46e5f0c1371454",
+      "publishedAt": "2026-12-22T05:04:58.951099+00:00",
+      "deadline": "",
+      "source": "牛客网·校招职位",
+      "verification": "待核验",
+      "status": "待投递",
+      "notes": "",
+      "target": false,
+      "priorityKind": "",
+      "createdAt": "2026-12-22T05:04:59.140199+00:00"
     },
     {
       "id": "nc-pw-470279",
@@ -473,23 +524,6 @@
       "createdAt": "2026-12-18T03:31:58.591649+00:00"
     },
     {
-      "id": "nc-pw-477249",
-      "company": "南京元序智科科技有限公司\n未知\n暂无",
-      "title": "Ai产品经理",
-      "city": "北京",
-      "batch": "2027 秋招",
-      "url": "https://www.nowcoder.com/jobs/detail/477249?deliverSource=1&pageSource=5001&channel=npJobTab&logid=32ab29de21b34e1d72b61f9d49f4fefe",
-      "publishedAt": "2026-12-17T04:11:27.700435+00:00",
-      "deadline": "",
-      "source": "牛客网·校招职位",
-      "verification": "待核验",
-      "status": "待投递",
-      "notes": "",
-      "target": false,
-      "priorityKind": "",
-      "createdAt": "2026-12-17T04:11:28.011094+00:00"
-    },
-    {
       "id": "nc-pw-469617",
       "company": "贝壳找房",
       "title": "AI产品经理（AI生态设计方向）【2027届校招】(J72705)",
@@ -505,23 +539,6 @@
       "target": false,
       "priorityKind": "",
       "createdAt": "2026-12-15T17:53:34.433440+00:00"
-    },
-    {
-      "id": "nc-pw-477584",
-      "company": "北森\n企业服务\n1000-9999人\n高新技术",
-      "title": "测评产品经理（北京）（J14862）",
-      "city": "北京",
-      "batch": "2027 秋招",
-      "url": "https://www.nowcoder.com/jobs/detail/477584?deliverSource=1&pageSource=5001&channel=npJobTab&logid=6a23ea1bb44b49972028ea7ca69b6d69",
-      "publishedAt": "2026-12-13T11:06:57.614406+00:00",
-      "deadline": "",
-      "source": "牛客网·校招职位",
-      "verification": "待核验",
-      "status": "待投递",
-      "notes": "",
-      "target": false,
-      "priorityKind": "",
-      "createdAt": "2026-12-13T11:06:57.875918+00:00"
     },
     {
       "id": "nc-pw-467318",
