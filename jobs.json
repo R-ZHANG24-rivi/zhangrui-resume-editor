@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-25T04:09:04.786618+00:00",
+  "exportedAt": "2026-12-26T04:06:44.288432+00:00",
   "focus": "北京 · 交互/视觉/AIGC/产品设计 · 互联网大厂/AI公司/外企",
   "jobs": [
     {
@@ -301,6 +301,23 @@
       "notes": "云产品线",
       "target": true,
       "priorityKind": "互联网大厂"
+    },
+    {
+      "id": "nc-pw-461272",
+      "company": "淘宝闪购\n消费生活\n1000-9999人\n牛客指数榜",
+      "title": "AI视觉设计师",
+      "city": "北京",
+      "batch": "2027 秋招",
+      "url": "https://www.nowcoder.com/jobs/detail/461272?deliverSource=1&pageSource=5001&channel=npJobTab&logid=1e6e91ee2286941e2410d71e948a528b",
+      "publishedAt": "2026-12-26T04:05:16.124152+00:00",
+      "deadline": "",
+      "source": "牛客网·校招职位",
+      "verification": "待核验",
+      "status": "待投递",
+      "notes": "",
+      "target": false,
+      "priorityKind": "",
+      "createdAt": "2026-12-26T04:05:16.301834+00:00"
     },
     {
       "id": "nc-pw-470127",
